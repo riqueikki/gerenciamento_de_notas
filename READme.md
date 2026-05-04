@@ -93,7 +93,7 @@ Digite as 4 notas bimestrais de Maria Souza:
 
 ## 👤 Autor
 
-Feito por **Seu Nome** — [github.com/seu-usuario](https://github.com/seu-usuario)
+Feito por **Seu Nome** — [github.com/seu-usuario]((https://github.com/riqueikk))
 
 ---
 
